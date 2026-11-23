@@ -28,7 +28,7 @@ class HistoryCleanup
 
     public const XML_PATH_HISTORY_LIFETIME = 'byte8_profile/profile_config/history_lifetime';
 
-    private const DEFAULT_RETENTION_DAYS = 14;
+    private const DEFAULT_RETENTION_DAYS = 7;
     private const MIN_RETENTION_DAYS = 1;
     private const BATCH_SIZE = 5000;
     private const MAX_BATCHES = 100;

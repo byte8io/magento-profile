@@ -10,5 +10,8 @@
         <job name="byte8_profile_queue_cleanup" instance="Byte8\Profile\Cron\Backend\QueueCleanup" method="execute">
             <schedule>15 2 * * *</schedule>
         </job>
+        <job name="byte8_profile_history_cleanup" instance="Byte8\Profile\Cron\Backend\HistoryCleanup" method="execute">
+            <schedule>41 2 * * *</schedule>
+        </job>
     </group>
 </config>
