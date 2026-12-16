@@ -12,6 +12,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 > `softcommerceltd` organisation; their compare links point there.
 
 ## [Unreleased]
+
+## [4.1.1] - 2026-12-16
 ### Fixed
 - schedule the profile history cleanup again (`byte8_profile_history_cleanup`, nightly at 02:41): the cron class survived the module consolidation but its crontab entry did not, so `byte8_profile_history` grew without bound since the move to the Byte8 suite; rows older than "Profile history lifetime" (default 7 days) are now removed nightly, and the class fallback when the setting is empty is 7 days to match the config default
 
